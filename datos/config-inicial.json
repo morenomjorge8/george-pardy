@@ -114,18 +114,17 @@
     {
       "retos": [
         {
-          "instrucciones": "“Sin decir groserías, cuando alguien está enojado decimos que se lo está llevando…”",
-          "material": "El video arranca en el 2:10. Páusalo después de la pregunta, antes de que contesten.",
-          "nombre": "Se lo está llevando…",
+          "instrucciones": "“Labor del hogar que te hace sudar la gota gorda.”",
+          "material": "El video arranca en el 9:23. Páusalo después de la pregunta, antes de que contesten.",
+          "nombre": "La gota gorda",
           "respuestas": [
-            { "texto": "La fregada", "puntos": 27 },
-            { "texto": "El diablo / demonio", "puntos": 22 },
-            { "texto": "La tostada", "puntos": 18 },
-            { "texto": "El tren", "puntos": 13 },
-            { "texto": "La que lo trajo", "puntos": 9 },
-            { "texto": "La tiznada", "puntos": 7 }
+            { "texto": "Trapear", "puntos": 27 },
+            { "texto": "Lavar el plato", "puntos": 25 },
+            { "texto": "Planchar", "puntos": 21 },
+            { "texto": "Barrer", "puntos": 14 },
+            { "texto": "Cocinar", "puntos": 9 }
           ],
-          "video": "https://www.youtube.com/watch?v=DYxFbqXEfUQ&t=130s"
+          "video": "https://www.youtube.com/watch?v=b7eEKcagddY&t=563s"
         },
         {
           "instrucciones": "“Cuando tu bebé llora mucho, ¿qué haces para calmarlo?”",
