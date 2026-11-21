@@ -124,7 +124,7 @@ Retos ya definidos (Minuto para Ganar): 1 A Bit Dicey, 2 Face the Cookie, 3 Liga
 - El proyector muestra el tablero como en el programa: dos columnas (1–4 y 5–8), lugares tapados con su número, las 3 del objetivo en **dorado** y las demás en azul; al destapar se ve la respuesta con sus puntos. Abajo las 3 casillas de strike.
 - El iPad ve el tablero completo desde antes (★ en las 3 del objetivo), "Mostrar tablero", "Destapar" en cada una, "Strike" (X grande y zumbido en el proyector), "Ocultar", "Quitar un strike" y "Reiniciar tablero". En el proyector: Espacio muestra el tablero, teclas 1–8 destapan, X marca strike.
 - Estado: `encuesta: null | { reveladas: [bool×8], strikes: 0–3, fin: null|'gano'|'perdio' }` dentro de `dobleONada` o `minijuegoLibre`.
-- Preguntas actuales: 1) b7eEKcagddY en el 9:23, "labor del hogar que te hace sudar la gota gorda"; 2) mismo episodio en el 7:52, bebé que llora; 3) b7eEKcagddY en el 3:47, "¿qué te haría sospechar que te están poniendo el cuerno?".
+- Preguntas actuales: 1) b7eEKcagddY en el 9:23, "labor del hogar que te hace sudar la gota gorda"; 2) b7eEKcagddY en el 13:44 (panteón, casa, hospital…); 3) b7eEKcagddY en el 3:47, "¿qué te haría sospechar que te están poniendo el cuerno?".
 
 ### Tic-Tac-Boom
 - Pasan 4 personas al frente, 2 de cada equipo. Se pasan una pelota por turnos y cada quien dice una palabra con la sílaba. Pierde quien tenga la pelota cuando explota la bomba.

@@ -127,17 +127,18 @@
           "video": "https://www.youtube.com/watch?v=b7eEKcagddY&t=563s"
         },
         {
-          "instrucciones": "“Cuando tu bebé llora mucho, ¿qué haces para calmarlo?”",
-          "material": "El video arranca en el 7:52. Páusalo después de la pregunta, antes de que contesten.",
-          "nombre": "Bebé que llora",
+          "instrucciones": "La pregunta sale en el video (13:44).",
+          "material": "El video arranca en el 13:44. Páusalo después de la pregunta, antes de que contesten.",
+          "nombre": "Pregunta 2",
           "respuestas": [
-            { "texto": "Arrullarlo / cargarlo", "puntos": 33 },
-            { "texto": "Darle de comer", "puntos": 23 },
-            { "texto": "Darle su chupón", "puntos": 21 },
-            { "texto": "Darle su juguete", "puntos": 11 },
-            { "texto": "Cambiarle el pañal", "puntos": 5 }
+            { "texto": "Panteón", "puntos": 26 },
+            { "texto": "Casa", "puntos": 23 },
+            { "texto": "Hospital", "puntos": 19 },
+            { "texto": "Iglesia", "puntos": 16 },
+            { "texto": "Parque", "puntos": 8 },
+            { "texto": "Hotel", "puntos": 5 }
           ],
-          "video": "https://www.youtube.com/watch?v=DYxFbqXEfUQ&t=472s"
+          "video": "https://www.youtube.com/watch?v=b7eEKcagddY&t=824s"
         },
         {
           "instrucciones": "“¿Qué te haría sospechar que te están poniendo el cuerno?”",
