@@ -127,9 +127,9 @@
           "video": "https://www.youtube.com/watch?v=b7eEKcagddY&t=563s"
         },
         {
-          "instrucciones": "La pregunta sale en el video (13:44).",
+          "instrucciones": "“Lugar abandonado donde podrías ver un fantasma.”",
           "material": "El video arranca en el 13:44. Páusalo después de la pregunta, antes de que contesten.",
-          "nombre": "Pregunta 2",
+          "nombre": "Lugar con fantasma",
           "respuestas": [
             { "texto": "Panteón", "puntos": 26 },
             { "texto": "Casa", "puntos": 23 },
