@@ -104,11 +104,11 @@ Retos ya definidos (Minuto para Ganar): 1 A Bit Dicey, 2 Face the Cookie, 3 Liga
 
 ### Completa la Canción
 - Cada reto tiene `opciones`: 2 artistas, cada uno con su video de YouTube. El proyector muestra los 2 artistas; el equipo elige y el moderador lo marca en el iPad (o con el mouse en el proyector). Aparece “▶ Abrir la canción” (tecla V) con el video del artista elegido; el moderador le pone pausa. Estado: `cancion: null | { eleccion: 0|1 }`.
-- Retos: Belinda / Benson Boone · Bad Bunny / Luis Miguel · Ricardo Arjona / Los Ángeles Azules.
+- Retos (videos con letra): Belinda “Muriendo Lento” / Maroon 5 “Sugar” · Bad Bunny “Neverita” / Luis Miguel “Culpable o No” · Ricardo Arjona “Fuiste Tú” / Los Ángeles Azules “El Listón de tu Pelo”.
 
 ### Atínale al Precio
 - Cada reto tiene `precio` (solo en el iPad) y `enlace` de Mercado Libre. El proyector muestra el producto y un botón “🛒 Ver en Mercado Libre” (tecla M) para corroborar.
-- Retos: Chevrolet Aveo 2024 (búsqueda de seminuevos, ≈ $240,000), Aspiradora Dyson V15 Detect (≈ $18,999), LEGO Architecture Nueva York 21028 (≈ $2,199). Los precios cambian: confirmarlos el día del juego.
+- Retos: Chevrolet Aveo 2024 (publicación MLM-6436728484, precio en el enlace), Aspiradora Dyson V15 Detect (≈ $18,999), LEGO Architecture Nueva York 21028 (≈ $2,199). Los precios cambian: confirmarlos el día del juego.
 
 ### Password
 - Pasa una pareja por equipo: uno da pistas y el otro adivina, **de espaldas al proyector**, donde aparece la palabra en grande. Cada turno dura **45 s**. Empieza el equipo que va por el doble (en el minijuego libre, el que tiene el turno); el retador sigue con las palabras siguientes, sin repetir.

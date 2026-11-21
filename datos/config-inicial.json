@@ -228,11 +228,11 @@
     {
       "retos": [
         {
-          "instrucciones": "¿Cuánto cuesta un Chevrolet Aveo 2024 (seminuevo) en Mercado Libre? Cada equipo da su precio; gana el que quede más cerca.",
-          "material": "Seminuevos 2024 en Mercado Libre: de unos $200,000 a $285,000. Abre el enlace y toma el precio que se vea, o elige una publicación antes del juego.",
+          "instrucciones": "¿Cuánto cuesta este Chevrolet Aveo 2024 seminuevo en Mercado Libre? Cada equipo da su precio; gana el que quede más cerca.",
+          "material": "Publicación elegida por el organizador. Confirma el precio en el enlace el día del juego.",
           "nombre": "Chevrolet Aveo 2024",
-          "precio": "≈ $240,000 (rango $200,000–$285,000)",
-          "enlace": "https://autos.mercadolibre.com.mx/chevrolet/aveo/2024/",
+          "precio": "Ver el precio en la publicación",
+          "enlace": "https://auto.mercadolibre.com.mx/MLM-6436728484-chevrolet-aveo-2024-_JM",
           "video": ""
         },
         {
@@ -258,10 +258,10 @@
         {
           "instrucciones": "",
           "material": "",
-          "nombre": "Belinda o Benson Boone",
+          "nombre": "Belinda o Maroon 5",
           "opciones": [
-            { "artista": "Belinda", "video": "https://www.youtube.com/watch?v=Rp2rEM931G4" },
-            { "artista": "Benson Boone", "video": "https://www.youtube.com/watch?v=yPaHm9w-EEw" }
+            { "artista": "Belinda", "video": "https://www.youtube.com/watch?v=LO-5zlzvaw0" },
+            { "artista": "Maroon 5", "video": "https://www.youtube.com/watch?v=N1BcpzPGlYQ" }
           ],
           "video": ""
         },
@@ -270,8 +270,8 @@
           "material": "",
           "nombre": "Bad Bunny o Luis Miguel",
           "opciones": [
-            { "artista": "Bad Bunny", "video": "https://www.youtube.com/watch?v=ilKOwU6Ghvk" },
-            { "artista": "Luis Miguel", "video": "https://www.youtube.com/watch?v=5yqKnzvSkIE" }
+            { "artista": "Bad Bunny", "video": "https://www.youtube.com/watch?v=ktliPqROesA" },
+            { "artista": "Luis Miguel", "video": "https://www.youtube.com/watch?v=AwX1_kWEXMg" }
           ],
           "video": ""
         },
@@ -280,8 +280,8 @@
           "material": "",
           "nombre": "Ricardo Arjona o Los Ángeles Azules",
           "opciones": [
-            { "artista": "Ricardo Arjona", "video": "https://www.youtube.com/watch?v=XbmTN4QneuY" },
-            { "artista": "Los Ángeles Azules", "video": "https://www.youtube.com/watch?v=vFffZ5uejA8" }
+            { "artista": "Ricardo Arjona", "video": "https://www.youtube.com/watch?v=OK7HgHRwqag" },
+            { "artista": "Los Ángeles Azules", "video": "https://www.youtube.com/watch?v=M51lUDyC-KQ" }
           ],
           "video": ""
         }
