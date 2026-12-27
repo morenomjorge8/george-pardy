@@ -4,20 +4,20 @@
       "nombre": "Comida",
       "preguntas": [
         {
-          "pregunta": "De estos 3 alimentos, ¿cuál es originario de América?\nA) El arroz\nB) El trigo\nC) La papa",
-          "respuesta": "C) La papa"
+          "pregunta": "¿De qué planta se hace el tequila?",
+          "respuesta": "Agave azul"
         },
         {
-          "pregunta": "¿Qué país es el mayor productor de café del mundo?",
-          "respuesta": "Brasil"
+          "pregunta": "Menciona 7 cítricos.",
+          "respuesta": "Valen: naranja, limón, lima, toronja, mandarina, pomelo, cidra, kumquat (naranja china), bergamota, clementina, yuzu, tangerina"
         },
         {
-          "pregunta": "¿Cuál es el cereal más consumido en el mundo?\nA) Maíz\nB) Arroz\nC) Trigo",
-          "respuesta": "B) Arroz"
+          "pregunta": "México le vende a Estados Unidos unos 143 millones de dólares de camarón al año. ¿Le vende más o menos de tomate?",
+          "respuesta": "Más: unos 3,000 millones de dólares, como 20 veces más"
         },
         {
-          "pregunta": "Alimentos engañosos: ¿cuál de estos alimentos es una legumbre y no un fruto seco?\nA) Almendra\nB) Cacahuate\nC) Pistache",
-          "respuesta": "B) Cacahuate"
+          "pregunta": "¿De qué continente es originaria la sandía?\nA) América\nB) Asia\nC) África",
+          "respuesta": "C) África"
         }
       ]
     },
@@ -46,41 +46,41 @@
       "nombre": "Datos",
       "preguntas": [
         {
-          "pregunta": "Según el INEGI, ¿cuántos habitantes tenía México en 2025?\nA) 130,911,314\nB) 134,014,024",
-          "respuesta": "A) 130,911,314 habitantes"
+          "pregunta": "¿Cuál es el estado más grande de México?\nA) Sonora\nB) Chihuahua\nC) Coahuila",
+          "respuesta": "B) Chihuahua"
         },
         {
-          "pregunta": "¿Cuáles son las tres entidades federativas más pobladas de México?",
-          "respuesta": "Estado de México, Ciudad de México y Jalisco, en ese orden (Censo 2020 del INEGI)"
+          "pregunta": "Sonora tiene 72 municipios. ¿Cuál de estos NO es de Sonora?\nA) Divisaderos\nB) Fronteras\nC) La Cruz\nD) Sahuaripa",
+          "respuesta": "C) La Cruz"
         },
         {
-          "pregunta": "¿Qué territorio tiene mayor superficie?\nA) Arizona\nB) Sonora",
-          "respuesta": "A) Arizona: 295,253 km² contra 179,355 km² de Sonora"
+          "pregunta": "California, en Estados Unidos, mide unos 424,000 km². Si sumamos Baja California y Baja California Sur, ¿miden más o menos?",
+          "respuesta": "Menos: juntas suman unos 145,000 km², como un tercio de California"
         },
         {
-          "pregunta": "¿Cuál es el estado de México que comparte frontera con más estados?",
-          "respuesta": "San Luis Potosí, con 9 vecinos: Coahuila, Nuevo León, Tamaulipas, Veracruz, Hidalgo, Querétaro, Guanajuato, Jalisco y Zacatecas"
+          "pregunta": "Según el INEGI 2025, ¿cuál es el estado menos poblado?\nA) Baja California Sur\nB) Colima\nC) Campeche",
+          "respuesta": "B) Colima"
         }
       ]
     },
     {
-      "nombre": "Música",
+      "nombre": "Historia",
       "preguntas": [
         {
-          "pregunta": "¿Cuál es el artista mexicano que más veces ha llenado el Auditorio Nacional?",
-          "respuesta": "Luis Miguel (más de 226 funciones agotadas)"
+          "pregunta": "¿En qué año empezó la Independencia de México?",
+          "respuesta": "1810"
         },
         {
-          "pregunta": "¿Qué artista interpreta la canción con la siguiente letra?\n“Why'd you have to go and make things so complicated? / I see the way you're acting like you're somebody else / Gets me frustrated”",
-          "respuesta": "Avril Lavigne (“Complicated”, 2002)"
+          "pregunta": "¿Quién fue el primer presidente de México?",
+          "respuesta": "Guadalupe Victoria"
         },
         {
-          "pregunta": "Menciona el nombre exacto de tres canciones de Christian Nodal.",
-          "respuesta": "Cualquiera de: Adiós Amor · Ya No Somos Ni Seremos · De Los Besos Que Te Di · Probablemente · No Te Contaron Mal · Dime Cómo Quieres · Botella Tras Botella · Aquí Abajo · Se Me Olvidó · Nace Un Borracho · Amor Tóxico · Te Voy a Olvidar · Pa' Olvidarme de Ella · La Sinvergüenza · Por el Resto de Tu Vida · Cazzualidades · Quédate · Me Dejé Llevar · AYAYAY! · Te Fallé"
+          "pregunta": "¿Cuál de estos estados de Estados Unidos nunca fue parte de México?\nA) Texas\nB) California\nC) Florida",
+          "respuesta": "C) Florida"
         },
         {
-          "pregunta": "¿Cuál de estos proyectos musicales tiene más reproducciones en su sesión de Tiny Desk Concert en YouTube?\nA) Carín León\nB) Rawayana\nC) 31 Minutos",
-          "respuesta": "C) 31 Minutos (más de 20 millones de vistas)"
+          "pregunta": "¿Cuántos años duró la Guerra de los Cien Años?\nA) 100\nB) 116\nC) 99",
+          "respuesta": "B) 116 (de 1337 a 1453)"
         }
       ]
     },
@@ -88,20 +88,20 @@
       "nombre": "Deportes",
       "preguntas": [
         {
-          "pregunta": "¿Qué equipos de la NFL están empatados con el mayor número de Super Bowls ganados en la historia?",
-          "respuesta": "Patriotas de Nueva Inglaterra y Acereros de Pittsburgh, con 6 cada uno"
+          "pregunta": "¿Qué país ganó el Mundial 2026?\nA) Argentina\nB) España\nC) Francia",
+          "respuesta": "B) España"
         },
         {
-          "pregunta": "¿En qué ciudad se celebraron los Juegos Olímpicos de Verano de 2012?",
-          "respuesta": "Londres"
+          "pregunta": "¿Qué país tiene más medallas de oro olímpicas en la historia?",
+          "respuesta": "Estados Unidos"
         },
         {
-          "pregunta": "¿Qué país ganó la Copa Mundial de la FIFA 2006, disputada en Alemania?",
-          "respuesta": "Italia (le ganó a Francia en penales)"
+          "pregunta": "¿Qué tenista tiene más títulos de Grand Slam?\nA) Roger Federer\nB) Rafael Nadal\nC) Novak Djokovic",
+          "respuesta": "C) Novak Djokovic (24)"
         },
         {
-          "pregunta": "¿Cuál de los siguientes pilotos tiene el mayor número de victorias en la historia de la Fórmula 1?\nA) Max Verstappen\nB) Lewis Hamilton\nC) Michael Schumacher",
-          "respuesta": "B) Lewis Hamilton (105 victorias)"
+          "pregunta": "¿Qué equipo tiene más Series Mundiales?\nA) Dodgers\nB) Yankees\nC) Cardenales",
+          "respuesta": "B) Yankees (27)"
         }
       ]
     }

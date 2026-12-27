@@ -2,7 +2,7 @@
    No toca el DOM: guardar, la hora y el redibujado llegan desde fuera con configurar(). */
 
 export const VALORES = [100, 200, 300, 400];
-export const CATEGORIAS_BASE = ['Comida', 'Hollywood', 'Datos', 'Música', 'Deportes'];
+export const CATEGORIAS_BASE = ['Comida', 'Hollywood', 'Datos', 'Historia', 'Deportes'];
 export const EQUIPO_COLOR = ['var(--rosa)', 'var(--turquesa)'];
 export const EQUIPO_TINTA = ['#FFFFFF', '#04232A'];
 export const OPCIONES_EQUIPO = [

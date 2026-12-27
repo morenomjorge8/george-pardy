@@ -63,7 +63,7 @@ En la pantalla del proyector, los controles aparecen al mover el mouse y se esco
 ## 4. Reglas del juego (no cambiarlas sin preguntar)
 
 ### Tablero
-- 5 categorías × 4 preguntas de 100, 200, 300 y 400 (5,000 puntos en total). Categorías actuales: Comida, Hollywood, Datos, Música, Deportes (editables).
+- 5 categorías × 4 preguntas de 100, 200, 300 y 400 (5,000 puntos en total). Categorías actuales: Comida, Hollywood, Datos, Historia, Deportes (editables).
 - Turnos alternados. Una respuesta incorrecta no resta puntos.
 - Al abrir una casilla, la pregunta crece desde la casilla hasta llenar la pantalla. El moderador ve la respuesta en el iPad antes de mostrarla.
 - Acciones: mostrar respuesta, acertó equipo 1, acertó equipo 2, nadie acertó (los tres marcan la casilla como jugada y pasan el turno), volver sin calificar (no marca nada).
