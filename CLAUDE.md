@@ -63,7 +63,7 @@ En la pantalla del proyector, los controles aparecen al mover el mouse y se esco
 ## 4. Reglas del juego (no cambiarlas sin preguntar)
 
 ### Tablero
-- 5 categorías × 4 preguntas de 100, 200, 300 y 400 (5,000 puntos en total). Categorías actuales: Comida, Harry Potter, Datos, Música, Deportes (editables).
+- 5 categorías × 4 preguntas de 100, 200, 300 y 400 (5,000 puntos en total). Categorías actuales: Comida, Hollywood, Datos, Música, Deportes (editables).
 - Turnos alternados. Una respuesta incorrecta no resta puntos.
 - Al abrir una casilla, la pregunta crece desde la casilla hasta llenar la pantalla. El moderador ve la respuesta en el iPad antes de mostrarla.
 - Acciones: mostrar respuesta, acertó equipo 1, acertó equipo 2, nadie acertó (los tres marcan la casilla como jugada y pasan el turno), volver sin calificar (no marca nada).
@@ -79,7 +79,7 @@ En la pantalla del proyector, los controles aparecen al mover el mouse y se esco
 - Fases: `oferta` (sí / no) → `ruleta` (esperando giro) → `jugando` (minijuego) → `resultado` (pantalla grande de ganó/perdió) → vuelve al tablero. El turno pasa al otro equipo cuando se resuelve.
 
 ### Ruleta
-- 18 casillas: 6 minijuegos × 3 (reto 1, 2 y 3). Id de casilla `"<juego>-<reto>"`. Orden intercalado: `for n in 1..3: for j in 0..5: push(j + "-" + n)`.
+- 15 casillas: 5 minijuegos × 3 (reto 1, 2 y 3). Completa la Canción está fuera de la ruleta (`fueraDeRuleta`): solo se abre desde el menú de Minijuegos. Id de casilla `"<juego>-<reto>"`. Orden intercalado: `for n in 1..3: for j in 0..5: push(j + "-" + n)`.
 - Cada casilla usada desaparece hasta "Nueva partida". El iPad muestra cuántas quedan de cada minijuego.
 - El giro se decide **una sola vez** en el dispositivo que lo pide y se guarda en el estado: `casilla`, `desfase` (aleatorio entre −0.35 y 0.35 del ancho de la casilla) y `giroEn` (marca de tiempo). Así todas las pantallas caen en la misma casilla.
 - Animación: 7 vueltas + destino, 5.2 s, `cubic-bezier(.12,.62,.08,1)`. Se anima si esa pantalla vio la fase `ruleta` **o** si `giroEn` tiene menos de 60 s (la sincronización puede saltarse la fase de espera). Si la página se recarga después, cae directo en la casilla sin girar.

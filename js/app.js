@@ -829,6 +829,7 @@ function renderControlDoble(d) {
       <button type="button" class="btn btn-primario" data-accion="don-girar">Girar la ruleta</button>
       <ul class="ctl-restantes" aria-label="Casillas que quedan en la ruleta">${MINIJUEGOS.map((m, j) => {
         const q = libres.filter(id => id.startsWith(j + '-')).length;
+        if (m.fueraDeRuleta) return '';
         return `<li${q ? '' : ' class="agotado"'}><span class="emoji" aria-hidden="true">${m.emoji}</span><span>${esc(m.nombre)}</span><b>${q}</b></li>`;
       }).join('')}</ul>`;
   } else if (d.fase === 'jugando') {
@@ -947,7 +948,7 @@ function renderEditor() {
   });
   h += '<h2>Retos de la ruleta</h2><p class="editor-intro">Cada minijuego sale hasta 3 veces; cada vez toca un reto distinto. Las instrucciones se ven en el proyector y el material solo en el control.</p>';
   MINIJUEGOS.forEach((m, j) => {
-    h += `<section class="cat-edit"><h3 class="reto-juego"><span class="emoji" aria-hidden="true">${m.emoji}</span> ${esc(m.nombre)}</h3>`;
+    h += `<section class="cat-edit"><h3 class="reto-juego"><span class="emoji" aria-hidden="true">${m.emoji}</span> ${esc(m.nombre)}${m.fueraDeRuleta ? ' <small class="leyenda">(fuera de la ruleta: solo en el menú de Minijuegos)</small>' : ''}</h3>`;
     if (m.segundos) h += `<label class="campo campo-timer">Video del temporizador (YouTube)<input type="url" maxlength="300" data-campo="video-temporizador" placeholder="https://www.youtube.com/watch?v=…" value="${esc(config.videoTemporizador)}"></label>`;
     if (m.bomba) h += `<p class="editor-intro campo-timer">En Tic-Tac-Boom el nombre de cada reto es su sílaba. Las de respaldo aparecen en el control para cambiarla si hace falta.</p>
       <label class="campo campo-timer">Sílabas de respaldo (separadas por coma)<input type="text" maxlength="60" data-campo="silabas-respaldo" placeholder="PAR, RES" value="${esc(config.silabasRespaldo)}"></label>`;

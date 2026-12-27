@@ -2,7 +2,7 @@
    No toca el DOM: guardar, la hora y el redibujado llegan desde fuera con configurar(). */
 
 export const VALORES = [100, 200, 300, 400];
-export const CATEGORIAS_BASE = ['Comida', 'Harry Potter', 'Datos', 'Música', 'Deportes'];
+export const CATEGORIAS_BASE = ['Comida', 'Hollywood', 'Datos', 'Música', 'Deportes'];
 export const EQUIPO_COLOR = ['var(--rosa)', 'var(--turquesa)'];
 export const EQUIPO_TINTA = ['#FFFFFF', '#04232A'];
 export const OPCIONES_EQUIPO = [
@@ -27,11 +27,13 @@ export const MINIJUEGOS = [
   { nombre: 'Minuto para Ganar', corto: 'Minuto', emoji: '⏱️', color: '#FFB81C', tinta: '#12163A', desc: 'Completen el reto en 60 segundos.', segundos: 60 },
   { nombre: 'Password', corto: 'Password', emoji: '🔑', color: '#00A3AD', tinta: '#04232A', desc: 'Pasa una pareja por equipo: uno da pistas y el otro adivina todas las palabras que pueda en 45 segundos. Empieza el equipo que va por el doble; si iguala o supera al rival, gana el reto.', password: true },
   { nombre: 'Atínale al Precio', corto: 'Atínale', emoji: '🏷️', color: '#22A35A', tinta: '#072A16', desc: 'Los dos equipos adivinan el precio. Si queda más cerca el equipo que va por el doble, gana; si queda más cerca el que va ganando, se lo impide.', precio: true },
-  { nombre: 'Completa la Canción', corto: 'Canción', emoji: '🎤', color: '#7B3FD6', tinta: '#FFFFFF', desc: 'Elijan a un participante y uno de los 2 artistas. Si sigue la letra 10 segundos cuando desaparezca, ganan.', cancion: true }
+  { nombre: 'Completa la Canción', corto: 'Canción', emoji: '🎤', color: '#7B3FD6', tinta: '#FFFFFF', desc: 'Elijan a un participante y uno de los 2 artistas. Si sigue la letra 10 segundos cuando desaparezca, ganan.', cancion: true, fueraDeRuleta: true }
 ];
-/* 18 casillas: cada minijuego 3 veces (reto 1, 2 y 3), intercaladas para que no queden juntas */
-export const CASILLAS = [];
-for (let n = 1; n <= 3; n++) for (let j = 0; j < MINIJUEGOS.length; j++) CASILLAS.push(`${j}-${n}`);
+/* Todas las casillas (para el menú de minijuegos) y las de la ruleta: los minijuegos fuera de la ruleta no salen al girar.
+   Orden intercalado: reto 1 de cada minijuego, luego reto 2, luego reto 3 */
+export const TODAS_CASILLAS = [];
+for (let n = 1; n <= 3; n++) for (let j = 0; j < MINIJUEGOS.length; j++) TODAS_CASILLAS.push(`${j}-${n}`);
+export const CASILLAS = TODAS_CASILLAS.filter(id => !MINIJUEGOS[+id.split('-')[0]].fueraDeRuleta);
 export const infoCasilla = id => { const [j, n] = id.split('-').map(Number); return { juego: MINIJUEGOS[j], j, n }; };
 
 /* Tic-Tac-Boom: la ruleta chica decide dónde va la sílaba; la bomba explota entre 30 y 45 s */
@@ -236,7 +238,7 @@ export function normalizarEstado(raw) {
     e.dobleONada = {
       equipo: d.equipo, c: d.c, i: d.i, fase: d.fase,
       gano: d.fase === 'resultado' ? d.gano === true : null,
-      casilla: CASILLAS.includes(d.casilla) ? d.casilla : null,
+      casilla: TODAS_CASILLAS.includes(d.casilla) ? d.casilla : null,
       desfase: Number.isFinite(d.desfase) ? Math.max(-0.4, Math.min(0.4, d.desfase)) : 0,
       giroEn: Number.isFinite(d.giroEn) ? d.giroEn : 0,
       reloj: normalizarReloj(d.reloj),
@@ -247,7 +249,7 @@ export function normalizarEstado(raw) {
     };
   }
   const L = raw.minijuegoLibre;
-  if (L && CASILLAS.includes(L.casilla)) e.minijuegoLibre = { casilla: L.casilla, reloj: normalizarReloj(L.reloj), bomba: normalizarBomba(L.bomba), encuesta: normalizarEncuesta(L.encuesta), password: normalizarPassword(L.password), cancion: normalizarCancion(L.cancion) };
+  if (L && TODAS_CASILLAS.includes(L.casilla)) e.minijuegoLibre = { casilla: L.casilla, reloj: normalizarReloj(L.reloj), bomba: normalizarBomba(L.bomba), encuesta: normalizarEncuesta(L.encuesta), password: normalizarPassword(L.password), cancion: normalizarCancion(L.cancion) };
   if (raw.eligiendoNombres && typeof raw.eligiendoNombres === 'object') e.eligiendoNombres = { turno: raw.eligiendoNombres.turno === 1 ? 1 : 0 };
   const v = raw.video;
   if (v && enlaceValido(v.url)) {
@@ -647,7 +649,7 @@ export function alternarPassword() {
 /* ---------- Minijuego libre: no suma puntos ni gasta casillas ---------- */
 export function abrirLibre(id) {
   const e = E();
-  if (!CASILLAS.includes(id) || e.abierta || e.dobleONada || e.eligiendoNombres) return;
+  if (!TODAS_CASILLAS.includes(id) || e.abierta || e.dobleONada || e.eligiendoNombres) return;
   cambiarEstado({ ...e, minijuegoLibre: { casilla: id, reloj: null, bomba: null, encuesta: null, password: null, cancion: null } });
 }
 export function cerrarLibre() {
